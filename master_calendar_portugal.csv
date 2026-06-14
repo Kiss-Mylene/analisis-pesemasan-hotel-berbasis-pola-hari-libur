@@ -1,0 +1,97 @@
+event_id,event_name,start_date,end_date,event_duration_days,event_type,event_scale,is_public_holiday,target_audience,host_city,host_region,venue_type,is_paid_entry,occurrence_month,season,year
+1,NOS Alive 2015,7/9/2015,7/11/2015,3,Music Festival,International,0,Youth,Oeiras,Grande Lisboa,Outdoor,1,7,Summer,2015
+2,Super Bock Super Rock 2015,7/16/2015,7/18/2015,3,Music Festival,International,0,Youth,Lisbon,Grande Lisboa,Indoor,1,7,Summer,2015
+3,Sumol Summer Fest 2015,7/3/2015,7/4/2015,2,Music Festival,National,0,Youth,Ericeira,Lisbon Region,Outdoor,1,7,Summer,2015
+4,EDPCOOLJAZZ 2015,7/19/2015,7/30/2015,11,Music Festival,International,0,General Public,Cascais,Grande Lisboa,Outdoor,1,7,Summer,2015
+5,FMM Sines 2015,7/17/2015,7/25/2015,8,Music Festival,International,0,General Public,Sines,Alentejo,Outdoor,0,7,Summer,2015
+6,FIFA Beach Soccer World Cup 2015,7/9/2015,7/19/2015,10,Sports,International,0,Sports Fans,Espinho,Norte,Outdoor,1,7,Summer,2015
+7,Moche Rip Curl Pro Portugal 2015,10/20/2015,10/31/2015,11,Sports,International,0,Sports Fans,Peniche,Centro,Outdoor,0,10,Autumn,2015
+8,Rock n Roll Maratona de Lisboa 2015,10/18/2015,10/18/2015,1,Sports,International,0,Sports Fans,Lisbon,Grande Lisboa,Outdoor,1,10,Autumn,2015
+9,Sintra Portugal Pro 2015,9/22/2015,9/27/2015,5,Sports,International,0,Sports Fans,Sintra,Grande Lisboa,Outdoor,0,9,Autumn,2015
+10,Carnaval de Portugal 2015,2/13/2015,2/17/2015,4,Cultural,National,0,General Public,Torres Vedras,Centro,Outdoor,0,2,Winter,2015
+11,International Chocolate Festival Obidos 2015,4/16/2015,5/3/2015,17,Cultural,National,0,General Public,Obidos,Centro,Outdoor,1,4,Spring,2015
+12,Festa de Sao Joao 2015,6/23/2015,6/24/2015,1,Cultural,National,0,General Public,Porto,Norte,Outdoor,0,6,Summer,2015
+13,Festa das Cruzes 2015,4/25/2015,5/3/2015,8,Cultural,Regional,0,General Public,Barcelos,Norte,Outdoor,0,4,Spring,2015
+14,Festival da Sardinha 2015,8/12/2015,8/16/2015,4,Cultural,Regional,0,General Public,Portimao,Algarve,Outdoor,0,8,Summer,2015
+15,Festival Chocalhos 2015,9/18/2015,9/20/2015,2,Cultural,Regional,0,General Public,Alpedrinha,Centro,Outdoor,0,9,Autumn,2015
+16,Serralves em Festa 2015,6/5/2015,6/7/2015,2,Art/Exhibition,National,0,General Public,Porto,Norte,Outdoor,0,6,Summer,2015
+17,MotelX Film Festival 2015,9/8/2015,9/13/2015,5,Art/Exhibition,International,0,General Public,Lisbon,Grande Lisboa,Indoor,1,9,Autumn,2015
+18,Umbrella Sky Project 2015,7/1/2015,9/30/2015,91,Art/Exhibition,International,0,General Public,Agueda,Centro,Outdoor,0,7,Summer,2015
+19,UEFA Euro 2016 Victory Celebration,7/10/2016,7/11/2016,1,Sports,National,0,Sports Fans,Lisbon,Grande Lisboa,Outdoor,0,7,Summer,2016
+20,Estoril Open 2016,4/25/2016,5/1/2016,6,Sports,International,0,Sports Fans,Cascais,Grande Lisboa,Outdoor,1,4,Spring,2016
+21,European Championship of Triathlon 2016,5/26/2016,5/29/2016,3,Sports,International,0,Sports Fans,Lisbon,Grande Lisboa,Outdoor,1,5,Spring,2016
+22,Rock in Rio Lisboa 2016,5/19/2016,5/29/2016,10,Music Festival,International,0,Youth,Lisbon,Grande Lisboa,Outdoor,1,5,Spring,2016
+23,NOS Alive 2016,7/7/2016,7/9/2016,2,Music Festival,International,0,Youth,Oeiras,Grande Lisboa,Outdoor,1,7,Summer,2016
+24,Super Bock Super Rock 2016,7/14/2016,7/16/2016,2,Music Festival,International,0,Youth,Lisbon,Grande Lisboa,Indoor,1,7,Summer,2016
+25,FMM Sines 2016,7/21/2016,7/30/2016,9,Music Festival,International,0,General Public,Sines,Alentejo,Outdoor,0,7,Summer,2016
+26,Carnaval di Portugal 2016,2/5/2016,2/9/2016,4,Cultural,National,0,General Public,Loule,Algarve,Outdoor,0,2,Winter,2016
+27,Festa de Santo Antonio 2016,6/12/2016,6/13/2016,1,Cultural,National,0,General Public,Lisbon,Grande Lisboa,Outdoor,0,6,Summer,2016
+28,International Chocolate Festival Obidos 2016,3/4/2016,4/3/2016,30,Cultural,National,0,General Public,Obidos,Centro,Outdoor,1,3,Spring,2016
+29,Silves Medieval Fair 2016,8/12/2016,8/21/2016,9,Cultural,National,0,General Public,Silves,Algarve,Outdoor,1,8,Summer,2016
+30,Web Summit 2016,11/7/2016,11/10/2016,3,Conference,International,0,Business Professionals,Lisbon,Grande Lisboa,Indoor,1,11,Autumn,2016
+31,Opening of MAAT Museum,10/5/2016,10/5/2016,0,Art/Exhibition,International,0,General Public,Lisbon,Grande Lisboa,Indoor,0,10,Autumn,2016
+32,Festas de Lisboa 2017,6/1/2017,6/30/2017,29,Cultural,National,0,General Public,Lisbon,Grande Lisboa,Outdoor,0,6,Summer,2017
+33,Festa de Sao Joao 2017,6/23/2017,6/24/2017,1,Cultural,National,0,General Public,Porto,Norte,Outdoor,0,6,Summer,2017
+34,Festival de Setembro 2017,9/15/2017,9/17/2017,2,Cultural,Regional,0,General Public,Ourem,Centro,Outdoor,0,9,Autumn,2017
+35,Festa dos Tabuleiros 2017,7/1/2017,7/10/2017,9,Cultural,National,0,General Public,Tomar,Centro,Outdoor,0,7,Summer,2017
+36,International Chocolate Festival Obidos 2017,3/10/2017,4/2/2017,23,Cultural,National,0,General Public,Obidos,Centro,Outdoor,1,3,Spring,2017
+37,NOS Alive 2017,7/6/2017,7/8/2017,2,Music Festival,International,0,Youth,Oeiras,Grande Lisboa,Outdoor,1,7,Summer,2017
+38,Super Bock Super Rock 2017,7/13/2017,7/15/2017,2,Music Festival,International,0,Youth,Lisbon,Grande Lisboa,Indoor,1,7,Summer,2017
+39,The BPM Festival 2017,9/14/2017,9/17/2017,3,Music Festival,International,0,Youth,Portimao,Algarve,Outdoor,1,9,Autumn,2017
+40,Aerosmith Concert MEO Arena,6/26/2017,6/26/2017,0,Music Festival,International,0,General Public,Lisbon,Grande Lisboa,Indoor,1,6,Summer,2017
+41,Bruno Mars Concert MEO Arena,4/4/2017,4/4/2017,0,Music Festival,International,0,Youth,Lisbon,Grande Lisboa,Indoor,1,4,Spring,2017
+42,Ariana Grande Concert MEO Arena,6/11/2017,6/11/2017,0,Music Festival,International,0,Youth,Lisbon,Grande Lisboa,Indoor,1,6,Summer,2017
+43,Guns N Roses Concert Lisbon,6/2/2017,6/2/2017,0,Music Festival,International,0,General Public,Oeiras,Grande Lisboa,Outdoor,1,6,Summer,2017
+44,Estoril Tennis Open 2017,4/29/2017,5/7/2017,8,Sports,International,0,Sports Fans,Cascais,Grande Lisboa,Outdoor,1,4,Spring,2017
+45,World RX of Portugal 2017,4/21/2017,4/23/2017,2,Sports,International,0,Sports Fans,Montalegre,Norte,Outdoor,1,4,Spring,2017
+46,Volta a Portugal 2017,8/4/2017,8/15/2017,11,Sports,National,0,Sports Fans,Multiple,Multiple,Outdoor,0,8,Summer,2017
+47,Final Taca de Portugal 2017,5/28/2017,5/28/2017,0,Sports,National,0,Sports Fans,Oeiras,Grande Lisboa,Outdoor,1,5,Spring,2017
+48,10km Marathon Swimming World Cup 2017,6/24/2017,6/24/2017,0,Sports,International,0,Sports Fans,Setubal,Lisbon Region,Outdoor,0,6,Summer,2017
+49,Silves Medieval Fair 2017,8/11/2017,8/20/2017,9,Cultural,National,0,General Public,Silves,Algarve,Outdoor,1,8,Summer,2017
+50,Umbrella Sky Project 2017,7/1/2017,9/30/2017,89,Art/Exhibition,International,0,General Public,Agueda,Centro,Outdoor,0,7,Summer,2017
+51,Centenary of Fatima Apparitions,5/12/2017,5/13/2017,1,Cultural,International,0,General Public,Fatima,Centro,Outdoor,0,5,Spring,2017
+52,MEO Sudoeste 2015,8/5/2015,8/9/2015,4,Music Festival,International,0,Youth,Zambujeira do Mar,Alentejo,Outdoor,1,8,Summer,2015
+53,MEO Sudoeste 2016,8/3/2016,8/7/2016,4,Music Festival,International,0,Youth,Zambujeira do Mar,Alentejo,Outdoor,1,8,Summer,2016
+54,MEO Sudoeste 2017,8/2/2017,8/6/2017,4,Music Festival,International,0,Youth,Zambujeira do Mar,Alentejo,Outdoor,1,8,Summer,2017
+55,Vodafone Paredes de Coura 2015,8/19/2015,8/22/2015,3,Music Festival,International,0,Youth,Paredes de Coura,Norte,Outdoor,1,8,Summer,2015
+56,Vodafone Paredes de Coura 2016,8/17/2016,8/20/2016,3,Music Festival,International,0,Youth,Paredes de Coura,Norte,Outdoor,1,8,Summer,2016
+57,Vodafone Paredes de Coura 2017,8/16/2017,8/19/2017,3,Music Festival,International,0,Youth,Paredes de Coura,Norte,Outdoor,1,8,Summer,2017
+58,WRC Rally de Portugal 2015,5/21/2015,5/24/2015,3,Sports,International,0,Sports Fans,Matosinhos,Norte,Outdoor,0,5,Spring,2015
+59,WRC Rally de Portugal 2016,5/19/2016,5/22/2016,3,Sports,International,0,Sports Fans,Matosinhos,Norte,Outdoor,0,5,Spring,2016
+60,WRC Rally de Portugal 2017,5/18/2017,5/21/2017,3,Sports,International,0,Sports Fans,Matosinhos,Norte,Outdoor,0,5,Spring,2017
+61,Boom Festival 2016,8/11/2016,8/18/2016,7,Music Festival,International,0,General Public,Idanha-a-Nova,Centro,Outdoor,1,8,Summer,2016
+62,New Year's Day,1/1/2015,1/1/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,1,Winter,2015
+63,Good Friday,4/3/2015,4/3/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,4,Spring,2015
+64,Easter Sunday,4/5/2015,4/5/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,4,Spring,2015
+65,Freedom Day,4/25/2015,4/25/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,4,Spring,2015
+66,Labor Day,5/1/2015,5/1/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,5,Spring,2015
+67,"Day of Portugal, Camões, and the Portuguese Communities",6/10/2015,6/10/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,6,Summer,2015
+68,Assumption Day,8/15/2015,8/15/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,8,Summer,2015
+69,Immaculate Conception,12/8/2015,12/8/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,12,Winter,2015
+70,Christmas Day,12/25/2015,12/25/2015,1,Public Holiday,National,1,General Public,National,National,Public Space,0,12,Winter,2015
+71,New Year's Day,1/1/2016,1/1/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,1,Winter,2016
+72,Good Friday,3/25/2016,3/25/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,3,Spring,2016
+73,Easter Sunday,3/27/2016,3/27/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,3,Spring,2016
+74,Freedom Day,4/25/2016,4/25/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,4,Spring,2016
+75,Labor Day,5/1/2016,5/1/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,5,Spring,2016
+76,Corpus Christi,5/26/2016,5/26/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,5,Spring,2016
+77,"Day of Portugal, Camões, and the Portuguese Communities",6/10/2016,6/10/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,6,Summer,2016
+78,Assumption Day,8/15/2016,8/15/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,8,Summer,2016
+79,Republic Day,10/5/2016,10/5/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,10,Autumn,2016
+80,All Saints' Day,11/1/2016,11/1/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,11,Autumn,2016
+81,Restoration of Independence Day,12/1/2016,12/1/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,12,Winter,2016
+82,Immaculate Conception,12/8/2016,12/8/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,12,Winter,2016
+83,Christmas Day,12/25/2016,12/25/2016,1,Public Holiday,National,1,General Public,National,National,Public Space,0,12,Winter,2016
+84,New Year's Day,1/1/2017,1/1/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,1,Winter,2017
+85,Good Friday,4/14/2017,4/14/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,4,Spring,2017
+86,Easter Sunday,4/16/2017,4/16/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,4,Spring,2017
+87,Freedom Day,4/25/2017,4/25/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,4,Spring,2017
+88,Labor Day,5/1/2017,5/1/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,5,Spring,2017
+89,"Day of Portugal, Camões, and the Portuguese Communities",6/10/2017,6/10/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,6,Summer,2017
+90,Corpus Christi,6/15/2017,6/15/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,6,Summer,2017
+91,Assumption Day,8/15/2017,8/15/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,8,Summer,2017
+92,Republic Day,10/5/2017,10/5/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,10,Autumn,2017
+93,All Saints' Day,11/1/2017,11/1/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,11,Autumn,2017
+94,Restoration of Independence Day,12/1/2017,12/1/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,12,Winter,2017
+95,Immaculate Conception,12/8/2017,12/8/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,12,Winter,2017
+96,Christmas Day,12/25/2017,12/25/2017,1,Public Holiday,National,1,General Public,National,National,Public Space,0,12,Winter,2017
